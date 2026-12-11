@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Velvora Designs — Shoe Boxes & Packaging Supply, Delhi</title>
+<meta name="claude:search" content="A light, minimal business website for a B2B packaging and shoe-box supplier. Visitors browse packaging products, read how ordering works, and send a quote enquiry through a validated form or WhatsApp. Clean white layout with a bronze accent and a stacked-box hero illustration, similar to a corporate wholesale supplier site.">
+<meta name="description" content="Velvora Designs sources shoe boxes, corrugated boxes and custom printed packaging at competitive wholesale prices through reliable manufacturing partners. Based in Delhi, India.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--bg2:#F7F8FA;--ink:#202A35;--mute:#687385;--acc:#B68B5A;--line:#E8EAED;--kraft:#C9A47A;--kraft2:#B38D62;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{font-family:Manrope,"Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:rgba(255,255,255,.94)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.alt{background:var(--bg2)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:800;max-width:20ch}
+.lead{color:var(--mute);max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:6px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);font-size:.95rem;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
+.btn-d{background:var(--ink);color:#fff}.btn-d:hover{background:#334252}
+.btn-l{background:transparent;color:var(--ink)}.btn-l:hover{background:var(--ink);color:#fff}
+.btn-wa{background:#1E8E4E;border-color:#1E8E4E;color:#fff}.btn-wa:hover{background:#17733f}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+.logo small{font-weight:500;color:var(--acc)}
+.mark{width:26px;height:26px;border:2px solid var(--ink);border-radius:3px;position:relative}
+.mark::after{content:"";position:absolute;left:-2px;right:-2px;top:6px;border-top:2px solid var(--acc)}
+.links{display:flex;align-items:center;gap:28px;list-style:none;padding:0}
+.links a{text-decoration:none;font-weight:600;font-size:.93rem;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+.links .btn{color:#fff;padding:10px 18px}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px;cursor:pointer;color:var(--ink)}
+/* hero */
+.hero{padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.tag{color:var(--acc);font-weight:700;font-size:.9rem}
+h1{font-size:clamp(2.2rem,4.8vw,3.6rem);font-weight:800;margin:14px 0 20px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);list-style:none;padding-left:0}
+.trust li{display:flex;gap:8px;align-items:center;font-size:.9rem;font-weight:600}
+.trust svg{color:var(--acc)}
+/* box composition */
+.stage{position:relative;aspect-ratio:1/.9;background:var(--bg2);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:#EEF0F3}
+.bx{position:absolute;border-radius:3px;z-index:1;box-shadow:0 14px 24px -14px rgba(32,42,53,.35)}
+.bx .lid{position:absolute;left:-3%;right:-3%;top:-4px;height:26%;border-radius:3px}
+.b1{left:10%;bottom:16%;width:52%;height:22%;background:#fff;border:1px solid var(--line)}
+.b1 .lid{background:#fff;border:1px solid var(--line);border-bottom:2px solid var(--acc)}
+.b1 span{position:absolute;bottom:22%;left:8%;font-weight:800;font-size:clamp(.55rem,1.2vw,.8rem);letter-spacing:.06em;color:var(--ink)}
+.b2{left:14%;bottom:38%;width:46%;height:20%;background:var(--kraft)}
+.b2 .lid{background:var(--kraft2)}
+.b3{left:18%;bottom:58%;width:40%;height:17%;background:var(--ink)}
+.b3 .lid{background:#2C3846;border-bottom:2px solid var(--acc)}
+.b4{right:8%;bottom:16%;width:28%;height:40%;background:var(--kraft)}
+.b4::before{content:"";position:absolute;left:0;right:0;top:46%;height:12%;background:#D9BC97}
+.b5{right:11%;bottom:56%;width:22%;height:14%;background:#fff;border:1px solid var(--line)}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p+p{margin-top:16px}.about p{color:var(--mute)}
+.hl{list-style:none;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.hl li{display:flex;gap:14px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);font-weight:700}
+.hl svg{color:var(--acc)}
+/* products */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;margin-top:48px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.ph{height:170px;background:var(--bg2);position:relative;border-bottom:1px solid var(--line)}
+.ph i{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);border-radius:3px;box-shadow:0 10px 18px -10px rgba(32,42,53,.4)}
+.card .bd{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.1rem}.card p{color:var(--mute);font-size:.93rem;flex:1}
+.card a{font-weight:700;color:var(--acc);text-decoration:none;margin-top:8px}
+.card a:hover{text-decoration:underline}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:2px solid var(--ink)}
+.why div{padding:28px 24px 0 0}
+.why svg{color:var(--acc);width:26px;height:26px}
+.why h3{font-size:1.05rem;margin:14px 0 8px}.why p{color:var(--mute);font-size:.93rem}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px;list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-top:56px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--acc);color:var(--acc);display:grid;place-items:center;font-weight:800;background:var(--bg2)}
+.steps li::after{content:"";position:absolute;top:20px;left:52px;right:-12px;border-top:1px dashed #CBD0D6}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:1.05rem;margin-bottom:8px}.steps p{color:var(--mute);font-size:.93rem}
+/* form */
+.enq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}
+label{font-weight:700;font-size:.88rem}label em{font-style:normal;color:var(--mute);font-weight:500}
+input,select,textarea{font:inherit;font-size:1rem;padding:12px 14px;border:1px solid #D5D9DE;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(182,139,90,.18)}
+.err{color:#B42318;font-size:.82rem;min-height:1em}
+.bad{border-color:#B42318}
+.note{grid-column:1/-1;padding:14px 16px;border-radius:6px;font-weight:600;font-size:.93rem;display:none}
+.note.ok{display:block;background:#ECF6EF;color:#17603A}.note.no{display:block;background:#FDECEA;color:#912018}
+/* contact */
+.cc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.cc a,.cc div{display:block;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:28px;background:#fff}
+.cc a:hover{border-color:var(--acc)}
+.cc svg{color:var(--acc);width:28px;height:28px}
+.cc h3{font-size:.95rem;color:var(--mute);font-weight:600;margin:16px 0 4px}
+.cc strong{font-size:1.15rem;word-break:break-word}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:64px 0 32px;font-size:.93rem}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer h4{font-size:.95rem;margin-bottom:14px}
+footer ul{list-style:none;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none;color:var(--mute)}footer a:hover{color:var(--ink)}
+footer p{color:var(--mute)}
+.copy{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:56px;height:56px;border-radius:50%;background:#1E8E4E;color:#fff;display:none;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+@media (max-width:960px){
+.hero .wrap,.about,.enq{grid-template-columns:1fr;gap:40px}
+.why,.steps{grid-template-columns:1fr 1fr;row-gap:36px}
+.steps li::after{display:none}
+.cc{grid-template-columns:1fr}
+.fg{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+.burger{display:block}
+.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 20px}
+.links.open{display:flex}
+.links li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+.links .btn{margin-top:14px;justify-content:center;border-bottom:1.5px solid var(--ink)}
+.fab{display:grid}
+}
+@media (max-width:560px){
+section{padding:72px 0}
+.why,.steps,form,.fg{grid-template-columns:1fr}
+form{padding:22px}
+.ctas .btn{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="ck" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="ml" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.6l1-1.1 2 .9c-.2 1.2-1.2 1.9-2.4 1.6C10.8 14.8 9 13 8.3 9.7 8 8.6 8.8 7.6 10 7.4l.9 2-1 .9"/></symbol>
+<symbol id="tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+<symbol id="rul" viewBox="0 0 24 24"><path d="M21.3 8.7 8.7 21.3a1 1 0 0 1-1.4 0l-4.6-4.6a1 1 0 0 1 0-1.4L15.3 2.7a1 1 0 0 1 1.4 0l4.6 4.6a1 1 0 0 1 0 1.4z"/><path d="m7.5 10.5 2 2M10.5 7.5l2 2M13.5 4.5l2 2M4.5 13.5l2 2"/></symbol>
+<symbol id="lay" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+<symbol id="usr" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="net" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6.5 17M12 11.5l5.5 5.5"/></symbol>
+<symbol id="mn" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<header>
+<nav class="wrap nav" aria-label="Main">
+<a href="#home" class="logo"><span class="mark" aria-hidden="true"></span>Velvora <small>Designs</small></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#mn"/></svg></button>
+<ul class="links" id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#contact">Contact</a></li>
+<li><a href="#enquiry" class="btn btn-d">Get a Quote</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<div>
+<p class="tag">Your trusted packaging partner</p>
+<h1>Packaging That Protects. Presentation That Impresses.</h1>
+<p class="lead">At Velvora Designs, we make packaging procurement simple. From shoe boxes to customized packaging solutions, we help businesses source quality boxes at competitive prices through reliable manufacturing partners.</p>
+<div class="ctas"><a href="#enquiry" class="btn btn-d">Request a Quote</a><a href="#products" class="btn btn-l">Explore Products</a></div>
+<ul class="trust">
+<li><svg class="i"><use href="#ck"/></svg>Competitive Wholesale Pricing</li>
+<li><svg class="i"><use href="#ck"/></svg>Custom Packaging Solutions</li>
+<li><svg class="i"><use href="#ck"/></svg>Bulk Order Support</li>
+</ul>
+</div>
+<div class="stage" role="img" aria-label="Stacked shoe boxes in white, kraft and charcoal finishes beside a kraft shipping carton">
+<div class="bx b3"><div class="lid"></div></div>
+<div class="bx b2"><div class="lid"></div></div>
+<div class="bx b1"><div class="lid"></div><span>VELVORA</span></div>
+<div class="bx b5"></div>
+<div class="bx b4"></div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="about">
+<div class="wrap about">
+<div>
+<h2>Simplifying Packaging Procurement for Businesses</h2>
+<div class="lead"><p>Velvora Designs is a packaging supply business focused on helping companies find reliable and cost-effective box solutions.</p>
+<p>We work with manufacturing partners to source and supply packaging products according to our customers’ requirements. Our goal is to make the process straightforward, transparent, and convenient — from understanding your requirements to coordinating your order.</p></div>
+</div>
+<ul class="hl">
+<li><svg class="i"><use href="#usr"/></svg>Customer-focused approach</li>
+<li><svg class="i"><use href="#net"/></svg>Reliable manufacturing network</li>
+<li><svg class="i"><use href="#tag"/></svg>Competitive pricing</li>
+<li><svg class="i"><use href="#rul"/></svg>Flexible packaging requirements</li>
+</ul>
+</div>
+</section>
+
+<section id="products">
+<div class="wrap">
+<h2>Packaging Solutions for Every Business</h2>
+<p class="lead">Tell us what you need and we’ll source it to your specification. Pricing depends on size, material and quantity, so every order is quoted individually.</p>
+<div class="grid" id="pgrid"></div>
+</div>
+</section>
+
+<section class="alt" id="why">
+<div class="wrap">
+<h2>Why Businesses Choose Us</h2>
+<div class="why">
+<div><svg class="i"><use href="#tag"/></svg><h3>Competitive Pricing</h3><p>Access cost-effective packaging solutions through our manufacturing network.</p></div>
+<div><svg class="i"><use href="#rul"/></svg><h3>Customization</h3><p>Packaging options based on your required size, material, and printing preferences.</p></div>
+<div><svg class="i"><use href="#lay"/></svg><h3>Bulk Order Assistance</h3><p>Support for businesses looking for packaging in bulk quantities.</p></div>
+<div><svg class="i"><use href="#usr"/></svg><h3>Simplified Ordering</h3><p>One point of contact to coordinate your packaging requirements and orders.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>How It Works</h2>
+<ol class="steps">
+<li><h3>Share Your Requirements</h3><p>Tell us your box type, dimensions, material, quantity, and specifications.</p></li>
+<li><h3>Get a Quotation</h3><p>We coordinate with our manufacturing partners and share a quotation.</p></li>
+<li><h3>Confirm Your Order</h3><p>Once specifications, pricing, and delivery terms are finalized, your order is confirmed.</p></li>
+<li><h3>Production & Delivery</h3><p>We coordinate production and delivery with our manufacturing partner.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="alt" id="enquiry">
+<div class="wrap enq">
+<div>
+<h2>Looking for a Reliable Box Supplier?</h2>
+<p class="lead">Let’s discuss your packaging requirements. Whether you need a small batch or bulk quantities, our team is ready to assist.</p>
+<p class="lead" style="margin-top:24px"><a href="#" class="btn btn-wa js-wa" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>Chat With Us on WhatsApp</a></p>
+</div>
+<form id="form" novalidate>
+<div class="f"><label for="name">Full Name</label><input id="name" autocomplete="name" required><span class="err"></span></div>
+<div class="f"><label for="company">Company / Business Name</label><input id="company" autocomplete="organization" required><span class="err"></span></div>
+<div class="f"><label for="phone">Phone Number</label><input id="phone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err"></span></div>
+<div class="f"><label for="email">Email Address <em>(optional)</em></label><input id="email" type="email" autocomplete="email"><span class="err"></span></div>
+<div class="f"><label for="product">Product Required</label><select id="product" required><option value="">Select a product</option></select><span class="err"></span></div>
+<div class="f"><label for="qty">Required Quantity</label><input id="qty" inputmode="numeric" placeholder="e.g. 5,000 pieces" required><span class="err"></span></div>
+<div class="f full"><label for="spec">Box Dimensions / Specifications</label><input id="spec" placeholder="e.g. 32 × 20 × 12 cm, 3-ply, one-colour print"><span class="err"></span></div>
+<div class="f full"><label for="msg">Additional Message</label><textarea id="msg" rows="4"></textarea></div>
+<div class="note" id="note" role="status" aria-live="polite"></div>
+<div class="full"><button class="btn btn-d" type="submit">Send Enquiry</button></div>
+</form>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<h2>Let’s Connect</h2>
+<div class="cc">
+<a href="#" class="js-tel"><svg class="i"><use href="#ph"/></svg><h3>Phone / WhatsApp</h3><strong class="js-phone"></strong></a>
+<a href="#" class="js-mail"><svg class="i"><use href="#ml"/></svg><h3>Business Email</h3><strong class="js-email"></strong></a>
+<div><svg class="i"><use href="#pin"/></svg><h3>Business Location</h3><strong>Delhi, India</strong></div>
+</div>
+<p style="margin-top:32px"><a href="#" class="btn btn-wa js-wa" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>Chat With Us on WhatsApp</a></p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fg">
+<div><a href="#home" class="logo"><span class="mark" aria-hidden="true"></span>Velvora <small>Designs</small></a><p style="margin-top:14px;max-width:34ch">Packaging supply partner helping businesses source quality boxes at competitive wholesale prices.</p></div>
+<div><h4>Quick Links</h4><ul><li><a href="#about">About Us</a></li><li><a href="#products">Products</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#enquiry">Get a Quote</a></li></ul></div>
+<div><h4>Products</h4><ul id="fprod"></ul></div>
+<div><h4>Contact</h4><ul><li><a href="#" class="js-tel js-phone"></a></li><li><a href="#" class="js-mail js-email"></a></li><li><p>Delhi, India</p></li></ul></div>
+</div>
+<p class="copy">© 2026 Velvora Designs. All Rights Reserved.</p>
+</div>
+</footer>
+<a href="#" class="fab js-wa" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg class="i" style="width:26px;height:26px"><use href="#wa"/></svg></a>
+
+<script>
+/* ==== EDIT YOUR CONTACT DETAILS HERE ==== */
+const CONTACT = {
+  phone: "+91 00000 00000",      // shown on the page
+  whatsapp: "910000000000",      // digits only, with country code
+  email: "info@yourdomain.com"
+};
+
+const PRODUCTS = [
+  ["Shoe Boxes","Durable and practical shoe packaging, available in different sizes and specifications.","#fff","#B68B5A",150,58],
+  ["Customized Shoe Boxes","Custom dimensions, printing, and branding options.","#202A35","#B68B5A",150,58],
+  ["Corrugated Boxes","Suitable for shipping, storage, and transportation.","#C9A47A","#D9BC97",110,96],
+  ["Printed Packaging Boxes","Packaging solutions with customized designs and branding.","#fff","#202A35",120,80],
+  ["Custom Packaging Solutions","Packaging sourced according to specific business requirements.","#B38D62","#fff",96,70]
+];
+const g = document.getElementById("pgrid"), sel = document.getElementById("product"), fp = document.getElementById("fprod");
+PRODUCTS.forEach(([n,d,c,a,w,h]) => {
+  g.insertAdjacentHTML("beforeend",`<article class="card"><div class="ph" aria-hidden="true"><i style="width:${w}px;height:${h}px;background:${c};border:1px solid #E8EAED;border-top:6px solid ${a}"></i></div><div class="bd"><h3>${n}</h3><p>${d}</p><a href="#enquiry" data-p="${n}">Enquire Now</a></div></article>`);
+  sel.add(new Option(n,n));
+  fp.insertAdjacentHTML("beforeend",`<li><a href="#products">${n}</a></li>`);
+});
+g.addEventListener("click", e => { const p = e.target.dataset.p; if (p) sel.value = p; });
+
+const waBase = "https://wa.me/" + CONTACT.whatsapp;
+document.querySelectorAll(".js-phone").forEach(el => el.textContent = CONTACT.phone);
+document.querySelectorAll(".js-email").forEach(el => el.textContent = CONTACT.email);
+document.querySelectorAll(".js-tel").forEach(el => el.href = "tel:" + CONTACT.phone.replace(/\s/g,""));
+document.querySelectorAll(".js-mail").forEach(el => el.href = "mailto:" + CONTACT.email);
+document.querySelectorAll(".js-wa").forEach(el => el.href = waBase + "?text=" + encodeURIComponent("Hello Velvora Designs, I’d like to discuss a packaging requirement."));
+
+const bg = document.querySelector(".burger"), menu = document.getElementById("menu");
+bg.onclick = () => { const o = menu.classList.toggle("open"); bg.setAttribute("aria-expanded", o); };
+menu.addEventListener("click", e => { if (e.target.tagName === "A") { menu.classList.remove("open"); bg.setAttribute("aria-expanded", false); } });
+
+const form = document.getElementById("form"), note = document.getElementById("note");
+const rules = {
+  name: v => v.length >= 2 || "Enter your full name.",
+  company: v => v.length >= 2 || "Enter your company or business name.",
+  phone: v => /^\+?[\d\s-]{10,15}$/.test(v) || "Enter a valid phone number, at least 10 digits.",
+  email: v => !v || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || "Enter a valid email address, or leave it blank.",
+  product: v => !!v || "Choose the product you need.",
+  qty: v => /\d/.test(v) || "Enter the quantity you need."
+};
+function check(id){
+  const el = document.getElementById(id), r = rules[id](el.value.trim()), err = el.nextElementSibling;
+  const ok = r === true; el.classList.toggle("bad", !ok); el.setAttribute("aria-invalid", !ok); err.textContent = ok ? "" : r; return ok;
+}
+Object.keys(rules).forEach(id => document.getElementById(id).addEventListener("blur", () => check(id)));
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const bad = Object.keys(rules).filter(id => !check(id));
+  if (bad.length){ note.className = "note no"; note.textContent = "Please correct the highlighted fields before sending."; document.getElementById(bad[0]).focus(); return; }
+  const v = id => document.getElementById(id).value.trim();
+  const text = `New enquiry — Velvora Designs\nName: ${v("name")}\nCompany: ${v("company")}\nPhone: ${v("phone")}\nEmail: ${v("email") || "-"}\nProduct: ${v("product")}\nQuantity: ${v("qty")}\nSpecifications: ${v("spec") || "-"}\nMessage: ${v("msg") || "-"}`;
+  note.className = "note ok";
+  note.innerHTML = `Your enquiry is ready. <a href="${waBase}?text=${encodeURIComponent(text)}" target="_blank" rel="noopener">Send it on WhatsApp</a> or <a href="mailto:${CONTACT.email}?subject=${encodeURIComponent("Packaging enquiry — " + v("company"))}&body=${encodeURIComponent(text)}">send it by email</a>.`;
+});
+</script>
+</body>
+</html>
+
